@@ -11,6 +11,8 @@ jobs:
           java-version: '25'
       - name: Arrange files
         run: |
+          sed -i 's/\[26.3.build,)/1.21.11-R0.1-SNAPSHOT/; s/release>25</release>21</' pom.xml
+          sed -i 's/26.3/1.21.11/' plugin.yml
           mkdir -p src/main/java/me/legendary src/main/resources
           mv *.java src/main/java/me/legendary/
           mv plugin.yml src/main/resources/
