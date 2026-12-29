@@ -1,0 +1,11 @@
+name: LegendaryWeapons
+version: '1.0'
+main: me.legendary.LegendaryWeapons
+api-version: '26.3'
+commands:
+  legendary:
+    description: Open the legendary weapons menu
+    permission: legendary.use
+permissions:
+  legendary.use:
+    default: op
