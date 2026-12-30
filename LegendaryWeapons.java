@@ -107,7 +107,7 @@ public class LegendaryWeapons extends JavaPlugin implements Listener {
             p.setVelocity(p.getVelocity().setY(0.1));
             p.getWorld().playSound(p.getLocation(), Sound.ITEM_MACE_SMASH_GROUND, 1f, 1f);
         }
-        e.setDamage(damage);
+        e.setDamage(1000);
     }
 
     private Weapon weaponOf(ItemStack item) {
