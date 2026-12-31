@@ -13,9 +13,9 @@ import org.bukkit.persistence.PersistentDataType;
 
 public enum Weapon {
     SOLAR_BLADE(Material.GOLDEN_SWORD, "Solar Blade", NamedTextColor.GOLD,
-            "Dash forward and ignite nearby enemies", 10, 11),
+            "Huge blast and lightning around you", 20, 11),
     BLOOD_TRIDENT(Material.TRIDENT, "Blood Trident", NamedTextColor.DARK_RED,
-            "Strike your target with lightning and heal", 15, 13),
+            "Lightning on your target and 10 piglins for 15s", 20, 13),
     TITAN_CLUB(Material.WOODEN_SHOVEL, "Titan Club", NamedTextColor.YELLOW,
             "Slam the ground and launch enemies", 20, 15);
 
