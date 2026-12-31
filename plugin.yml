@@ -8,4 +8,4 @@ commands:
     permission: legendary.use
 permissions:
   legendary.use:
-    default: op
+    default: true
